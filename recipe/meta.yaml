@@ -3,7 +3,7 @@
 
 package:
   name: r-giant
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f30249e33bc3571b300ba4059a68032573b71dd47dadbd1db52d28645554fb05
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
